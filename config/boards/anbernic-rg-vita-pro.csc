@@ -80,3 +80,6 @@ function pre_config_uboot_target__anbernic_rg_vita_pro_boot_order() {
 	sed -i -e "s/#define BOOT_TARGETS.*/#define BOOT_TARGETS \"${rockchip_uboot_targets[*]}\"/" include/configs/rockchip-common.h
 	regular_git diff -u include/configs/rockchip-common.h || true
 }
+
+# enable suspend
+POWER_MANAGEMENT_FEATURES=yes
